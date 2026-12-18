@@ -1,0 +1,18 @@
+{
+  "title": "Rev & Trail Powersports & Moto Gear Specs",
+  "id": "usoftglobal/revandtrail-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "446 Motorcycle, ATV & Powersports product specs, USD price bands & 250 buying g…",
+  "description": "Structured open dataset of 446 verified motorcycle, atv & powersports product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 16 categories. Curated from Rev & Trail (https://revandtrail.com/en) and live buying guides (https://revandtrail.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "motorcycle-atv-powersports",
+    "revandtrail"
+  ]
+}

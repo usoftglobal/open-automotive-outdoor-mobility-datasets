@@ -1,0 +1,18 @@
+{
+  "title": "Car Gear Picks Automotive Accessories Specs",
+  "id": "usoftglobal/cargearpicks-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "1,200 Car Accessories & Automotive product specs, USD price bands & 250 buying…",
+  "description": "Structured open dataset of 1,200 verified car accessories & automotive product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 31 categories. Curated from Car Gear Picks (https://cargearpicks.com/en) and live buying guides (https://cargearpicks.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "car-accessories-automotive",
+    "cargearpicks"
+  ]
+}

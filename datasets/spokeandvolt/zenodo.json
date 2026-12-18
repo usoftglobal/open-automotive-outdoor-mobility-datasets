@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "Spoke & Volt: Cycling & E-Bikes Product Specifications, Price Bands & Buying Guides Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Structured open dataset for <strong>Cycling & E-Bikes</strong> curated from <a href=\"https://spokeandvolt.com/en\">Spoke & Volt (spokeandvolt.com)</a>. Contains 686 verified product entities with observed USD market price ranges and technical specifications (<code>products.csv</code>), plus 250 structured buying guides with FAQs and selection criteria (<code>buying_guides.json</code>) spanning 13 categories (of 1,399 live guides in source as of 2026-12-18).</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "Cycling & E-Bikes",
+      "product specifications",
+      "buying guides",
+      "price benchmarks",
+      "open dataset",
+      "spokeandvolt.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://spokeandvolt.com/en",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-automotive-outdoor-mobility-datasets/tree/main/datasets/spokeandvolt",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}
